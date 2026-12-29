@@ -28,32 +28,27 @@ I build web applications with **Next.js, TypeScript, Node.js and MongoDB**, and 
 
 ## Tech stack
 
-**Languages**<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&theme=light" alt="JavaScript, TypeScript, Python, C++, HTML, CSS" height="44" />
-</picture>
+### Languages
 
-**Frontend**<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" alt="React, Next.js, Tailwind CSS" height="44" />
-</picture><br />
-<sub>Also Hero UI and shadcn/ui</sub>
+<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&theme=dark" alt="JavaScript, TypeScript, Python, C++, HTML, CSS" height="44" />
 
-**Backend and databases**<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres&theme=light" alt="Node.js, Express, FastAPI, MongoDB, PostgreSQL" height="44" />
-</picture><br />
-<sub>Also Mongoose, REST API integration and modular architecture</sub>
+### Frontend
 
-**Tools and delivery**<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=light" alt="Git, GitHub, GitHub Actions" height="44" />
-</picture><br />
-<sub>Also CI/CD fundamentals, testing, code review and production deployment</sub>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="React, Next.js, Tailwind CSS" height="44" />
+
+Also Hero UI and shadcn/ui
+
+### Backend and databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres&theme=dark" alt="Node.js, Express, FastAPI, MongoDB, PostgreSQL" height="44" />
+
+Also Mongoose, REST API integration and modular architecture
+
+### Tools and delivery
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="Git, GitHub, GitHub Actions" height="44" />
+
+Also CI/CD fundamentals, testing, code review and production deployment
 
 **Auth and payments:** Better Auth, role-based access control, Stripe, SSLCommerz
 
